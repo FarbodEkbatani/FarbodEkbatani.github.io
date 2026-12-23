@@ -14,16 +14,11 @@ I study the interplay of operations, economics, and computer science, applying a
 
 Job market paper: [Non-Exclusive Notifications for Ride-Hailing at Lyft](https://uchicago.box.com/s/rl4lbx3ywyydhqt9sgv8tl3tiz2sr6dn) · [CV](https://drive.google.com/file/d/1H8mjJmDUVHCTcfbD_-1hs_-a7ZxSNGfh/view?usp=sharing)
 
-# Upcoming Talks
+# Talks
 
 **Non-Exclusive Notifications for Ride-Hailing at Lyft**
 
 * **November 14, 2026** — [WORDS](https://sites.duke.edu/words2026), Fuqua School of Business, Durham
-
-# Past Talks
-
-**Non-Exclusive Notifications for Ride-Hailing at Lyft**
-
 * **November 3, 2026** — INFORMS Annual Meeting, San Francisco  
 * **August 31, 2026** — Rotman Young Scholar Seminar, Online
 * **July 21, 2026** — RMP Conference, Ross School of Business, Ann Arbor  
