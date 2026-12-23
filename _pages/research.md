@@ -23,7 +23,7 @@ author_profile: true
  
   * ### [Prophet Inequalities with Cancellation Costs](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4779633)
     * With Rad Niazadeh, Pranav Nuti, and Jan Vondrák
-    * Furthcoming in Operations Research
+    * Forthcoming in Operations Research
     * In Proceedings of the 27th ACM Conference on Economics and Computation (EC 2026)
     * In Proceedings of the 56th Annual ACM Symposium on Theory of Computing (STOC 2024)
     * Companion note, [Bounded Best Buyers: Prophet Inequalities Revisited](https://pranavnuti.com/Bounded%20Best%20Buyers.pdf), Easy Peasy Workshop (EC 2026)
